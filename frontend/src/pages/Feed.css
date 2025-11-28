@@ -1,0 +1,107 @@
+.feed-container {
+  padding: 30px;
+}
+
+.feed-title {
+  font-size: 28px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.feed-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.feed-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+
+  border-radius: 18px;
+  padding: 25px;
+
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  box-shadow: 0 0 35px rgba(180, 60, 255, 0.2);
+}
+
+.feed-poster {
+  width: 160px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(110, 0, 200, 0.4);
+}
+
+.feed-content {
+  flex: 1;
+}
+
+.feed-movie-title {
+  font-size: 22px;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.feed-from,
+.feed-note {
+  color: #ddd;
+  margin: 4px 0;
+  font-size: 15px;
+}
+
+.feed-actions {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-accept,
+.btn-reject {
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.2s ease-in-out;
+}
+
+.btn-accept {
+  background: #4caf50;
+  color: white;
+}
+
+.btn-accept:hover {
+  background: #3e8f42;
+}
+
+.btn-reject {
+  background: #ff5555;
+  color: white;
+}
+
+.btn-reject:hover {
+  background: #d94444;
+}
+
+.accepted-label {
+  font-size: 15px;
+  color: #79ff9f;
+  font-weight: bold;
+}
+
+/* Smooth fade animation */
+.fade-in {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
